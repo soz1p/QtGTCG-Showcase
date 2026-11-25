@@ -1,0 +1,9 @@
+build*/
+.vs/
+*.user
+*.obj
+*.o
+*.exe
+*.pdb
+__pycache__/
+*.pyc
