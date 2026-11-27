@@ -99,10 +99,5 @@ Qt 6 또는 Qt 5 (Widgets, Gui, OpenGL), OpenGL 3.3 Core, C++17 컴파일러가 
 | `qtgtcg` · `main.cpp` | 2×2 멀티뷰 창 구성 |
 | `mesh3D.vs` · `mesh3D.fs` | GLSL 셰이더 (양면 Lambert) |
 
-## Background
-
-연구실 GTCG 스터디에서 공부한 개념을 직접 구현한 프로젝트입니다. 스터디 코드의 출처는 WiseNine/QtGTCG이며, 이 저장소는 4분할 3D 뷰어를 정리한 포트폴리오 버전입니다. 연구실의 의료영상·물리 시뮬레이션 코드는 포함하지 않습니다.
-
----
 
 <sub>전소진 · Jeon Sojin · Graphics Engineer &nbsp;|&nbsp; <a href="https://soz1p.github.io/jeon-sojin-portfolio/">Portfolio</a> · <a href="https://github.com/soz1p">GitHub</a> · <a href="https://www.linkedin.com/in/soz1p">LinkedIn</a> · jeonsoz1p@gmail.com</sub>
