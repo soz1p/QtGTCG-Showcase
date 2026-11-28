@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-d97a1c?style=flat-square" alt="C++"> <img src="https://img.shields.io/badge/Qt%20Widgets-d97a1c?style=flat-square" alt="Qt Widgets"> <img src="https://img.shields.io/badge/QOpenGLWidget-d97a1c?style=flat-square" alt="QOpenGLWidget"> <img src="https://img.shields.io/badge/OpenGL%203.3%20Core-d97a1c?style=flat-square" alt="OpenGL 3.3 Core"> <img src="https://img.shields.io/badge/GLSL-d97a1c?style=flat-square" alt="GLSL"> <img src="https://img.shields.io/badge/CMake-d97a1c?style=flat-square" alt="CMake">
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-d97a1c?style=flat-square" alt="C/C++"> <img src="https://img.shields.io/badge/Qt%20Widgets-d97a1c?style=flat-square" alt="Qt Widgets"> <img src="https://img.shields.io/badge/QOpenGLWidget-d97a1c?style=flat-square" alt="QOpenGLWidget"> <img src="https://img.shields.io/badge/OpenGL%203.3%20Core-d97a1c?style=flat-square" alt="OpenGL 3.3 Core"> <img src="https://img.shields.io/badge/GLSL-d97a1c?style=flat-square" alt="GLSL"> <img src="https://img.shields.io/badge/CMake-d97a1c?style=flat-square" alt="CMake">
 </p>
 
 > **핵심 기여** &nbsp; 기하학과 좌표 변환 이론을 Qt/OpenGL 4시점 멀티뷰 뷰어로 직접 구현했습니다.
