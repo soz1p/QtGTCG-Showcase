@@ -100,4 +100,4 @@ Qt 6 또는 Qt 5 (Widgets, Gui, OpenGL), OpenGL 3.3 Core, C++17 컴파일러가 
 | `mesh3D.vs` · `mesh3D.fs` | GLSL 셰이더 (양면 Lambert) |
 
 
-<sub>전소진 · Jeon Sojin · Graphics Engineer &nbsp;|&nbsp; <a href="https://soz1p.github.io/jeon-sojin-portfolio/">Portfolio</a> · <a href="https://github.com/soz1p">GitHub</a> · <a href="https://www.linkedin.com/in/soz1p">LinkedIn</a> · jeonsoz1p@gmail.com</sub>
+<sub>전소진 · Jeon Sojin · Software Engineer (C/C++) &nbsp;|&nbsp; <a href="https://soz1p.github.io/jeon-sojin-portfolio/">Portfolio</a> · <a href="https://github.com/soz1p">GitHub</a> · <a href="https://www.linkedin.com/in/soz1p">LinkedIn</a> · jeonsoz1p@gmail.com</sub>
